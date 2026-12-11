@@ -29,7 +29,9 @@ I created Impulse Lab to share that part of the work. Here you’ll be able to t
 
 ## Deployment Index
 
-The first deployment is still to come. I’ll link each project here alongside its architecture write-up so you can move between the design and the code.
+**[AWS Secure Landing Zone](https://github.com/elite-impulse-lab/aws-secure-landing-zone)** · Terraform
+
+Compare three approaches to multi-account AWS governance. Start with empty organizational units and workload policies, then explore isolated networking and encrypted audit logs. [Run the five mocked plan tests](https://github.com/elite-impulse-lab/aws-secure-landing-zone#try-it) without AWS credentials.
 
 ### What Each Guide Will Cover
 
